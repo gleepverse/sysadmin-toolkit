@@ -1,0 +1,7 @@
+{
+  "checks": [
+    {"name": "Локальний Nginx", "type": "http", "url": "http://127.0.0.1:8080/", "expected_status": 200, "timeout": 3},
+    {"name": "MongoDB",         "type": "tcp",  "host": "127.0.0.1", "port": 27017},
+    {"name": "SSH",             "type": "tcp",  "host": "127.0.0.1", "port": 22}
+  ]
+}
